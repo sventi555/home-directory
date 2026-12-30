@@ -30,11 +30,3 @@ vim.opt.smartindent = true
 vim.opt.foldmethod = 'indent'
 vim.opt.foldlevel = 99
 vim.opt.foldenable = true
-
--- register file types
-vim.api.nvim_create_autocmd('BufRead', {
-  pattern = 'firestore.rules',
-  callback = function()
-    vim.bo.filetype = 'firestore-rules'
-  end,
-})

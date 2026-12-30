@@ -48,9 +48,9 @@ return {
           'biome',
           'tailwindcss',
           'cssls',
-          'rust_analyzer',
-          -- 'gopls',
           -- 'pyright',
+          -- 'rust_analyzer',
+          -- 'gopls',
         },
         automatic_enable = true,
       })

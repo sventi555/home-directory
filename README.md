@@ -35,6 +35,8 @@ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
 
 ## Neovim
 
+Install [tree-sitter-cli](https://github.com/tree-sitter/tree-sitter/releases)
+
 ```
 brew install neovim ripgrep fd
 mkdir -p ~/.config
@@ -66,5 +68,5 @@ ssh-keygen -f ~/.ssh/id_rsa
 brew install nvm
 source ~/.zshrc
 nvm install node
-corepack enable pnpm
+curl -fsSL https://get.pnpm.io | sh -
 ```
